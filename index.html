@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Restaurantcito</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    
+<nav class="navbar navbar-expand-lg bg-burgundy" data-bs-theme="dark">
+    <div class="container">
+        <a class="navbar-brand col-2" href="#"><img class="logo-chefcito" src="assets/img/remy.png"
+                alt="logo-chefcito"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link active fs-3" aria-current="page" href="#">Inicio</a>
+                <a class="nav-link fs-3" href="#platos">Nuestros Platos</a>
+                <a class="nav-link fs-3" href="#vinos">Vinos</a>
+                <a class="nav-link fs-3" href="#contacto">Contacto</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<header>
+
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="3000">
+                <img src="assets/img/inside-restaurant1.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="assets/img/inside-restaurant2.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="assets/img/inside-restaurant3.jpg" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <h1 class="text-center my-5 display-1 fw-medium">Restaurantcito</h1>
+</header>
+
+
+<section class="container my-5"> 
+
+    <h2 id="platos" class="text-center my-5 display-5 fw-normal">Nuestros platos</h2>
+    <!-- agregar tarjetas con los platos, imagenes etc -->
+
+    <div class="row gap-5 justify-content-evenly"> 
+
+        <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+            <img src="assets/img/pan-seared-scallops.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">pan-seared scallops</h5>
+                <p class="card-text">braised short rib, celery root puree, brussels sprouts, delicata squash
+                    content.</p>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+        </div>
+        <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+            <img src="assets/img/lamb-chops.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">grilled double lamb chops</h5>
+                <p class="card-text">sauteéd spinach, romesco, harissa lamb jus</p>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+        </div>
+        <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+            <img src="assets/img/crispy-skin-salmon.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">crispy skin salmon</h5>
+                <p class="card-text">spätzle, maitake mushrooms, asparagus, citrus beurre blanc</p>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+        </div>
+
+                <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+                    <img src="assets/img/beef-wellington.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">beef wellington</h5>
+                        <p class="card-text">potato purée, glazed root vegetables, red wine demi-glace</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                    </div>
+                </div>
+                <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+                    <img src="assets/img/lobster-risotto.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">lobster risotto</h5>
+                        <p class="card-text">butter poached lobster tail, truffle, crispy onions</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                    </div>
+                </div>
+                <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+                    <img src="assets/img/chilean-seabass.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">chilean seabass</h5>
+                        <p class="card-text">cauliflower purèe, chimichurri, grilled lemon</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                    </div>
+                </div>
+
+        <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+            <img src="assets/img/octopus.jpeg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">oven roasted octopus</h5>
+                <p class="card-text">white bean purée, pee wee potatoes, roasted tomatoes, chili oil and chimichurri</p>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+        </div>
+        <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+            <img src="assets/img/gordon-ramsay-rib-eye.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">rib eye</h5>
+                <p class="card-text">16 ounces, grilled broccolini, peppercorn sauce</p>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+        </div>
+        <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+            <img src="assets/img/jidori-chicken-scallopini.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Jidori Chicken Scallopini</h5>
+                <p class="card-text">roasted pee wee potatoes, artichokes, tuscan kale, truffle chicken jus</p>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+        </div>
+
+
+
+
+    </div>
+
+</section>
+
+<section class="container my-5">
+    <h2 id="vinos" class="text-center my-5 display-5 fw-normal">Vinos</h2>
+<img src="assets/img/wines.jpg" class="img-fluid rounded-2" alt="Wines">
+<div class="row text-center justify-content-evenly mt-3">
+
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                    aria-expanded="true" aria-controls="collapseOne">
+                    blanco
+                </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <p class="mb-1">chardonnay, <strong>felton road,</strong> <em>bannockburn,</em> central otago, 2013
+                    <small>$47.890</small>
+                </p>
+                <p class="mb-1"><span class="badge text-bg-secondary">new</span> chenin blanc, <strong>a.a. bodenhorst,</strong>
+                    <em>secateurs,</em> swartland, 2018
+                    <small>$18.590</small>
+                </p>
+                <p class="mb-1">riesling, <strong>jean-baptiste adam,</strong> <em>kaefferkopf, grand cru,</em> alsace, 2013
+                    <small>$83.490</small>
+                </p>
+                <p class="mb-1">roussanne blend, <strong>tablas creek vineyard,</strong> <em>esprit de tablas blanc,</em> paso robles,
+                    2015 <small>$92.790</small></p>
+                <p class="mb-1">sauvignon blanc, <strong>chateau de sancerre,</strong> sancerre, 2017 <small>$35.990</small></p>
+                <p class="mb-1">viognier, <strong>darioush,</strong> <em>signature,</em> napa valley, 2017 <small>$58.760</small></p>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                    rose
+                </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse
+                    plugin adds the appropriate classes that we use to style each element. These classes control the overall
+                    appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with
+                    custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go
+                    within the <code>.accordion-body</code>, though the transition does limit overflow.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    tinto
+                </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse
+                    plugin adds the appropriate classes that we use to style each element. These classes control the overall
+                    appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with
+                    custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go
+                    within the <code>.accordion-body</code>, though the transition does limit overflow.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                    espumante / champagne
+                </button>
+            </h2>
+            <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse
+                    plugin adds the appropriate classes that we use to style each element. These classes control the overall
+                    appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with
+                    custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go
+                    within the <code>.accordion-body</code>, though the transition does limit overflow.
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</section>
+
+
+
+
+
+
+<section class="py-5 bg-burgundy text-white d-none d-lg-block">
+    <div class="container d-flex justify-content-between py-5">
+        <h2 class="display-5 fw-medium">Medios de Pago</h2>
+        <div class="d-flex gap-5">
+            <i class="fa-brands fa-cc-visa fa-4x"></i>
+            <i class="fa-brands fa-cc-mastercard fa-4x"></i>
+            <i class="fa-brands fa-cc-amex fa-4x"></i>
+            <i class="fa-brands fa-cc-paypal fa-4x"></i>
+            <i class="fa-brands fa-cc-diners-club fa-4x"></i>
+            <i class="fa-brands fa-cc-discover fa-4x"></i>
+        </div>
+    </div>
+</section>
+<footer class="bg-dark text-white py-5">
+    <div class="container py-5">
+        <div class="row justify-content-evenly justify-content-md-between">
+            <div class="col-10 col-sm-10 col-md-6 mb-5 mb-md-0">
+                <h5 class="mb-5 fs-1" id="contacto">Contacto y Ubicación</h5>
+                <p><strong>Alfredo Linguini</strong></p>
+                <p><i class="fa-solid fa-phone"></i> +56911111111</p>
+                <p><i class="fa-solid fa-envelope"></i> alfredo.linguini@restaurantcito.cl</p>
+                <p><i class="fa-solid fa-location-dot"></i> Calle Falsa 123</p>
+            </div>
+            <div class="col-10 col-sm-10 col-md-6 mb-5 mb-md-0">
+                <h5 class="mb-5 fs-1">Desarrollado por Curso 0044</h5>
+                <div class="d-flex justify-content-evenly">
+                    <p><i class="fa-brands fa-square-github fa-3x"></i></p>
+                    <p><i class="fa-brands fa-linkedin fa-3x"></i></p>
+                    <p><i class="fa-solid fa-envelope fa-3x"></i></p>
+                    <p><button id="btnTop">Ir arriba</button></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/4cd51ffab3.js" crossorigin="anonymous"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

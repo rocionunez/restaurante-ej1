@@ -1,0 +1,24 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background-image: url(../img/border-roses.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    backdrop-filter: blur(10px);
+}
+
+.logo-chefcito {
+        width: 20%;
+}
+
+.bg-burgundy {
+    background-color: #740707;
+}
+
+.accordion {
+    --bs-accordion-active-color: white;
+    --bs-accordion-active-bg: #740707;
+    --bs-accordion-btn-color: black;
+    --bs-accordion-btn-focus-box-shadow: none;
+}
