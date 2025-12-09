@@ -1,0 +1,27 @@
+Comando                 |  Definición breve                 |Ejemplo de uso
+git --version             Muestra la versión instalada de     git --version
+                          Git 
+git init                  Inicializa un repositorio Git en 
+                          el directorio actual                git init
+git add                   Agrega cambios al área de           git add .
+                          preparación, con el punto 
+                          agrega todos los archivos 
+
+git commit                Registra los cambios, con -m       git commit -m "Primer
+                          agregamos descripción              commit"
+
+git status                Muestra el estado del              git status
+                          repositorio
+
+pwd                       print working directory,           pwd
+                          se utiliza para mostrar la ruta 
+                          completa del directorio actual
+clear                     se utiliza para "limpiar" la      clear
+                          consola           
+cd                        change directory, se utiliza      cd NomrbeCarpeta o cd ..
+                          para cambiar el directorio 
+                          actual y "viajar" entre nodos     
+touch                     Para crear archivos               touch NombreArchivo.ext
+
+
+mkdir                     Para crear nuevas carpetas        mkdir NombreCarpetaNueva
